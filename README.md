@@ -5,7 +5,7 @@ Voxel igra preživljavanja za mobitel i računalo, s modovima u JSON obliku.
 ## Objava na GitHub Pages
 1. Učitaj sve datoteke iz zipa u korijen repozitorija.
 2. Settings > Pages > Deploy from a branch > main, / (root).
-3. Otvori adresu `https://<korisnik>.github.io/<repozitorij>/`.
+3. Otvori adresu `https://kow097.github.io/GRUDA/`.
 
 ## Instalacija
 - Android (Chrome): izbornik > Instaliraj aplikaciju.
